@@ -1,4 +1,54 @@
-baseURL = 'https://example.org/'
-locale = 'en-us'
-title = 'My New Hugo Project'
+baseURL = 'https://hudsoncemetery.org/'
+languageCode = 'en-us'
+title = 'Hudson Cemetery'
 theme = 'papermod'
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = false
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+
+  [[menu.main]]
+name = "History"
+url = "/history/"
+weight = 2
+
+[[menu.main]]
+name = "Burial Records"
+url = "/records/"
+weight = 3
+
+[[menu.main]]
+name = "Memorials"
+url = "/memorials/"
+weight = 4
+
+[[menu.main]]
+name = "Map"
+url = "/map/"
+weight = 5
+
+[[menu.main]]
+name = "Photos"
+url = "/photos/"
+weight = 6
+
+[[menu.main]]
+name = "Documents"
+url = "/documents/"
+weight = 7
+
+[[menu.main]]
+name = "Donate"
+url = "/donate/"
+weight = 8
+
+[[menu.main]]
+name = "Contact"
+url = "/contact/"
+weight = 9
